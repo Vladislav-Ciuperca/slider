@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+
+
+    <div id="app">
+
+
+        <div id="container">
+
+            <button @click="prev" id="left">left</button>
+
+            <div id="carousel">
+
+                <div class="imgCont"><img :src="images[i]" alt=""></div>
+
+                <div class="menu">
+                    <div @click="set(index)" v-for="img,index in images" class="item"><img :src="img"></div>
+                </div>
+
+            </div>
+
+            <button @click="next" id="right">right</button>
+
+        </div>
+
+
+    </div>
+
+
+    <script src="script/myscript.js"></script>
+</body>
+
+</html>
